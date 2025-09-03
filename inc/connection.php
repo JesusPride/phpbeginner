@@ -11,6 +11,6 @@ $connection = mysqli_connect(
     $database
 ) or die("Database can not connect");
 
-if ($connection) {
-    echo "Database connected successfuly";
-}
+// if ($connection) {
+//     echo "Database connected successfuly";
+// }
